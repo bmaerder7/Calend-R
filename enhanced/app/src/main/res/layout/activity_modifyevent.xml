@@ -1,0 +1,107 @@
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/modifyevent"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="24dp"
+    tools:context=".ModifyEventActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_horizontal">
+        <ImageButton
+            android:id="@+id/deleteEventButton"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:layout_gravity="start"
+            android:contentDescription="@string/delete_event_desc"
+            android:src="@drawable/outline_delete_24"
+            android:backgroundTint="@color/greenHighlight"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="start"
+            android:paddingTop="10dp"
+            android:paddingBottom="20dp"
+            android:paddingStart="5dp"
+            android:paddingEnd="5dp"
+            android:textSize="25sp"
+            android:layout_gravity="center_horizontal"
+            android:text="@string/modify"
+            android:fontFamily="@font/sevillana"
+            android:textColor="@color/greenMain"
+            android:textStyle="bold"/>
+
+        <ImageButton
+            android:id="@+id/saveEventButton"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:layout_gravity="start"
+            android:contentDescription="@string/save_event_desc"
+            android:src="@drawable/outline_check_small_24"
+            android:backgroundTint="@color/greenHighlight"/>
+
+    </LinearLayout>
+
+    <GridLayout
+        android:id="@+id/modifyEventDisplay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:rowCount="6"
+        android:columnCount="1">
+        <EditText
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_gravity="fill"
+            android:text=""
+            android:tag="title"/>
+        <Spinner
+            android:id="@+id/dateSpinner"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:entries="@array/date_options"
+            android:tag="day"/>
+        <Spinner
+            android:id="@+id/timeSpinner"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:entries="@array/time_options"
+            android:tag="time"/>
+        <EditText
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_gravity="fill"
+            android:text=""
+            android:tag="description"/>
+        <EditText
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_gravity="fill"
+            android:text=""
+            android:tag="location"/>
+        <CheckBox
+            android:id="@+id/smsCheckbox"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/sms_checkbox"
+            android:layout_gravity="start"/>
+    </GridLayout>
+
+</LinearLayout>

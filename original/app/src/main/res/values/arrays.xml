@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string-array name="date_options">
+        <item>Select Day</item>
+        <item>Monday</item>
+        <item>Tuesday</item>
+        <item>Wednesday</item>
+        <item>Thursday</item>
+        <item>Friday</item>
+        <item>Saturday</item>
+        <item>Sunday</item>
+    </string-array>
+
+    <string-array name="time_options">
+        <item>Select Time</item>
+        <item>6am</item>
+        <item>8am</item>
+        <item>10am</item>
+        <item>12pm</item>
+        <item>2pm</item>
+        <item>4pm</item>
+        <item>6pm</item>
+        <item>8pm</item>
+        <item>10pm</item>
+    </string-array>
+
+    <string-array name="profile_options">
+        <item>Select Profile</item>
+        <item>Personal</item>
+        <item>School</item>
+        <item>Work</item>
+        <item>Family</item>
+    </string-array>
+
+</resources>

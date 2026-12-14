@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/addEventScreen"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="24dp"
+    tools:context=".AddEventActivity">
+
+    <ImageButton
+        android:id="@+id/backButton"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:src="@drawable/outline_arrow_back_24"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@string/back_desc"
+        android:layout_gravity="start" />
+
+    <TextView
+        android:id="@+id/newEventTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/add_event_title"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp"
+        android:textColor="@color/greenMain"
+        android:fontFamily="@font/sevillana"/>
+
+    <EditText
+        android:id="@+id/eventName"
+        android:autofillHints=""
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/name_event"
+        android:inputType="text"
+        android:layout_marginBottom="12dp" />
+
+    <LinearLayout
+        android:baselineAligned="false"
+        android:id="@+id/dateTimeRow"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="12dp">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/date_spinner"
+                android:textSize="14sp"
+                android:textColor="@color/greenDark"/>
+
+            <Spinner
+                android:id="@+id/dateSpinner"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:entries="@array/date_options"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:layout_marginStart="8dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/time_spinner"
+                android:textSize="14sp"
+                android:textColor="@color/greenDark"/>
+
+            <Spinner
+                android:id="@+id/timeSpinner"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:entries="@array/time_options" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <EditText
+        android:id="@+id/eventDescription"
+        android:autofillHints=""
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/event_desc"
+        android:inputType="textMultiLine"
+        android:minLines="2"
+        android:layout_marginBottom="12dp" />
+
+    <EditText
+        android:id="@+id/eventLocation"
+        android:autofillHints=""
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/event_location"
+        android:inputType="text"
+        android:layout_marginBottom="12dp" />
+
+    <CheckBox
+        android:id="@+id/smsReminderCheckbox"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/sms_checkbox"
+        android:layout_gravity="start"/>
+
+    <Button
+        android:id="@+id/saveEventButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/greenHighlight"
+        android:text="@string/save_event"
+        android:textColor="@color/greenDark"/>
+
+</LinearLayout>
